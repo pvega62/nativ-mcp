@@ -6,7 +6,7 @@ AI-powered localization for any MCP-compatible tool — [Claude Code](https://do
 
 [Nativ](https://usenativ.com) is a localization platform that uses AI to translate content while respecting your brand voice, translation memory, glossaries, and style guides. This MCP server brings Nativ's full localization engine into your AI coding workflow.
 
-<a href="https://smithery.ai/server/@nativ-ai/nativ-mcp"><img alt="Smithery" src="https://smithery.ai/badge/@nativ-ai/nativ-mcp"></a>
+[![Official MCP Registry: Nativ](https://img.shields.io/badge/Official%20MCP%20Registry-Nativ-5A45FF)](https://registry.modelcontextprotocol.io/?search=io.github.Nativ-Technologies%2Fnativ)
 [![MCP Badge](https://lobehub.com/badge/mcp/nativ-ai-nativ-mcp)](https://lobehub.com/mcp/nativ-ai-nativ-mcp)
 
 ---
@@ -124,11 +124,11 @@ The full server has **54 tools**. Use the
 [usage and output guide](docs/using-nativ.md) for context, files, review and export.
 The table below is a selection, not the complete catalogue.
 
-- Text: inspect workspace guidance, search memory, translate, then save approved pairs separately.
-- Images: extract wording, review replacements, render a candidate image. The output remains raster artwork.
-- Audio/video: inspect capabilities and voices, transcribe, translate related turns, review, then synthesize. Dubbing does not automatically translate the visible picture.
-- Saved subtitles: read review rows, save edits and regenerate the final export. A QC workbook is a different deliverable.
-- Custom integrations: use local/hosted MCP or the JSON adapter; the REST API and SDKs have their own request contracts.
+- **Text**: inspect workspace guidance, search memory, translate, then save approved pairs separately.
+- **Images**: extract wording, review replacements, render a candidate image. The output remains raster artwork.
+- **Audio/video**: inspect capabilities and voices, transcribe, translate related turns, review, then synthesize. Dubbing does not automatically translate the visible picture.
+- **Saved subtitles**: read review rows, save edits and regenerate the final export. A QC workbook is a different deliverable.
+- **Custom integrations**: use local/hosted MCP or the JSON adapter; the REST API and SDKs have their own request contracts.
 
 ### ChatGPT is a separate connection
 
@@ -165,7 +165,6 @@ See [authentication boundaries](docs/hosting.md#authentication-boundaries).
 | `remux_video` | Mux a WAV onto a registered video |
 | `parse_subtitle` | Parse a local SRT/ITT into timed cues |
 | `localize_subtitles` | Localize subtitles in-memory from SRT/ITT and/or video STT |
-
 | `clone_voice` | Create a Google voice clone from reference speech and spoken consent |
 | `create_byo_voice` | Create and save an original-speaker clone from audio/video, or a Google clone with consent |
 | `delete_saved_voice` | Delete a saved cloned voice when requested |
